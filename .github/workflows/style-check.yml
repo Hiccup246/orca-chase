@@ -11,7 +11,7 @@ jobs:
       - name: Test using Node.js
         uses: actions/setup-node@v7
         with:
-          node-version: "20.13.1"
+          node-version: "26.15.0"
 
       - name: Install Dependancies
         run: npm install
